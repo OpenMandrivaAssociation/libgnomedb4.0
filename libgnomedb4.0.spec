@@ -18,6 +18,11 @@ URL:		https://www.gnome-db.org/
 Source0:	ftp://ftp.gnome.org/pub/GNOME/sources/%{pkgname}/%{pkgname}-%git.tar.bz2
 Patch1:		libgnomedb-fix-str-fmt.patch
 Patch2:		libgnomedb-remove-duplicated-header.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(libgnomeui-2.0)
 BuildRequires:	pkgconfig(libgda-4.0)
 BuildRequires:	scrollkeeper
